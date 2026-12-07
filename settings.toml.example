@@ -1,0 +1,18 @@
+# Wi-Fi設定（2.4GHz帯のみ対応）
+CIRCUITPY_WIFI_SSID = "your_wifi_ssid"
+CIRCUITPY_WIFI_PASSWORD = "your_wifi_password"
+
+# 気象庁（JMA）天気予報・アメダス設定
+# xxxxxx = 県 / y=エリア / zzzzz = アメダス
+JMA_BASE_URL = "https://www.jma.go.jp/bosai/forecast/data"
+JMA_PREF_CODE = "xxxxxx"
+JMA_AREA_INDEX = y
+JMA_AMEDAS_BASE = "https://www.jma.go.jp/bosai/amedas/data"
+JMA_AMEDAS_STN = "zzzzz"
+
+# iCloud公開カレンダーURL（webcal:// を https:// に書き換えたもの）
+ICLOUD_ICS_URL = "https://aaaa-calendars.icloud.com/......"
+
+# 夜間モード（電子ペーパー白画面化＋OLED消灯）の時間帯
+NIGHT_START_HOUR = 23
+NIGHT_END_HOUR = 6

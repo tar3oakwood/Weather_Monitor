@@ -1,0 +1,11 @@
+# 秘匿情報（Wi-Fiパスワード・iCloud公開URL）
+settings.toml
+
+# OS・エディタ生成ファイル
+.DS_Store
+Thumbs.db
+.Trashes
+.Spotlight-V100
+.fseventsd
+__pycache__/
+*.py[cod]
