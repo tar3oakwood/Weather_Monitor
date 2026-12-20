@@ -9,3 +9,8 @@ Thumbs.db
 .fseventsd
 __pycache__/
 *.py[cod]
+*.stl
+*.bak
+*.3mf
+*.~
+*.gcode
